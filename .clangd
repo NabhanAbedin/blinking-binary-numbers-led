@@ -1,0 +1,8 @@
+CompileFlags:
+  Add:
+    - --target=avr
+    - -mmcu=atmega328p
+    - -DF_CPU=16000000UL
+    - -Os
+    - -isystem
+    - /opt/homebrew/Cellar/avr-gcc@9/9.5.0_2/avr/include
